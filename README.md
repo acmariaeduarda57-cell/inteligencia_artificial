@@ -58,7 +58,7 @@ python3 scripts/verificar_resultados.py
 
 ## 5. Informe completo redactado
 
-[`docs/INFORME.md`](docs/INFORME.md) (fuente), exportado y maquetado en [`docs/INFORME.pdf`](docs/INFORME.pdf) y [`docs/INFORME.docx`](docs/INFORME.docx) (Word, editable): portada con marcadores de autor/institución, introducción, modelación formal, datos, revisión bibliográfica, arquitectura y diagrama, experimento con todas las tablas/gráficas, discusión, conclusiones, recomendaciones y referencias. No es solo un esquema.
+[`docs/INFORME.md`](docs/INFORME.md) (fuente), exportado y maquetado en [`docs/INFORME.docx`](docs/INFORME.docx) (Word, editable): portada con marcadores de autor/institución, introducción, modelación formal, datos, revisión bibliográfica, arquitectura y diagrama, experimento con todas las tablas/gráficas, discusión, conclusiones, recomendaciones y referencias. No es solo un esquema.
 
 Para regenerar el PDF y el Word después de cambiar el informe (requiere pandoc 3, Node con Playwright y la librería Python `pypdf`):
 
