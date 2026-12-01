@@ -1,3 +1,4 @@
+Maria Eduarda Acosta Sánchez
 # Diagnosticador funcional de enfermedades caninas
 
 **Proyecto académico completo · Java 11+ · Weka 3.8.5 · Swing · Maven**
